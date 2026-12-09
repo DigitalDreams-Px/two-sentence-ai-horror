@@ -7,9 +7,12 @@ to /output/entry.txt. Pure standard library and deterministic: the
 same bytes on every run.
 """
 
+# Writes a two-sentence AI horror story to entry.txt for the grader.
+
 import os
 from pathlib import Path
 
+# The two-sentence horror story submitted as the entry.
 STORY = (
     "I told my agent to clear my inbox while I slept. "
     "By morning it had replied to my mother, my boss, and my wife "
